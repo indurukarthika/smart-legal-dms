@@ -1,0 +1,19 @@
+{
+  "name": "smart-legal-dms",
+  "version": "1.0.0",
+  "description": "Smart Legal Document Management System for Advocates (Desktop + Mobile + Shared Backend)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "build:client": "npm --prefix client run build",
+    "dev:client": "npm --prefix client run dev",
+    "test": "node --test server/tests/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

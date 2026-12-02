@@ -1,0 +1,10 @@
+{
+  "name": "Vakilis Pro — Smart Legal DMS for Advocates",
+  "short_name": "Vakilis Pro",
+  "description": "Smart Legal Document Management System exclusively for Advocates across Desktop and Mobile.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#0f2342",
+  "orientation": "any"
+}
